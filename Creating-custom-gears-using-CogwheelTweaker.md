@@ -2,6 +2,7 @@ Requires [CogwheelTweaker](https://www.curseforge.com/minecraft/mc-mods/cogwheel
 For custom assets (models/textures/blockstates) you'll need a loader like [Open Loader](https://www.curseforge.com/minecraft/mc-mods/open-loader)
 
 #### Note: Legacy models are not supported with templates so you will have to create your own assets for any gears using legacy models
+#### Note: This doesn't show how to make custom assets or show all ways to configure your gears because it's the same as cogwheel tweaker 
 
 ## Code examples:
 
